@@ -15,7 +15,7 @@ struct Node{
         next = nullptr;
 
     }
-
+                                    
 };
  Node* Convertarr2ll(vector<int>arr){
     Node* head = new Node(arr[0]); //head will points to first element as usal

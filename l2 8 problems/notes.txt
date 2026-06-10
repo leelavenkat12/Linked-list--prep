@@ -1,0 +1,22 @@
+Node* removesHead(Node* head){
+    if(head == NULL){
+        return head;
+    }
+    Node*temp = head;
+    head = head->next;
+    delete head;
+    return head;
+}
+
+as suupose 12 8 5 7 4
+is this if head == null then  no element there so return head simply
+or else intialize a varible pointer = head and send head =>next
+delte current head;
+and delte that head whcih there first;
+as print(head) i wrote that is the function where traversing through ll and print it
+
+
+
+as to delte the tail of ll
+we have to find the next to the elmn whihc next is nullptr
+if elment of ll has only 1 that will be only head and that will be only tail
